@@ -1,0 +1,29 @@
+ /* this file is not for navbar css file , see style file inside of style folder*/
+.navbar {
+    background: #007BFF;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  
+  background: linear-gradient(90deg, #ff6a00, #ee0979, #00c6ff, #0072ff);
+  background-size: 200% 200%;
+
+  -webkit-background-clip: text;   /* Chrome/Safari */
+  background-clip: text;           /* newer spec */
+  -webkit-text-fill-color: transparent; /* removes solid fill */
+}
+
